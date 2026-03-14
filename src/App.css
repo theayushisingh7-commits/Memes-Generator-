@@ -1,38 +1,92 @@
-.App {
-  text-align: center;
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Poppins",sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#667eea,#764ba2);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.app{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  width:100%;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.card{
+  background:white;
+  padding:40px;
+  border-radius:15px;
+  width:420px;
+  text-align:center;
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
 }
 
-.App-link {
-  color: #61dafb;
+.card h1{
+  margin-bottom:10px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.card p{
+  color:gray;
+  margin-bottom:20px;
+}
+
+.generateBtn{
+  padding:12px 20px;
+  border:none;
+  border-radius:8px;
+  background:#667eea;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+}
+
+.generateBtn:hover{
+  background:#5563d6;
+}
+
+.imageContainer{
+  margin-top:20px;
+}
+
+.imageContainer img{
+  width:100%;
+  border-radius:10px;
+  margin-top:10px;
+}
+
+.downloadBtn{
+  margin-top:15px;
+  padding:10px 18px;
+  border:none;
+  border-radius:8px;
+  background:#28a745;
+  color:white;
+  cursor:pointer;
+}
+
+.downloadBtn:hover{
+  background:#1f8a38;
+}
+
+.loader{
+  margin:20px auto;
+  border:5px solid #f3f3f3;
+  border-top:5px solid #667eea;
+  border-radius:50%;
+  width:40px;
+  height:40px;
+  animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+  0%{transform:rotate(0deg);}
+  100%{transform:rotate(360deg);}
 }
